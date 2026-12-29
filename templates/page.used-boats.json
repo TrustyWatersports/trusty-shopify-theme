@@ -23,90 +23,20 @@
     "used-boats-grid": {
       "type": "used-boats-grid",
       "blocks": {
-        "boat_zib9mi": {
+        "boat_6XMAUJ": {
           "type": "boat",
           "settings": {
-            "boat_image": "shopify://shop_images/IMG_4541.jpg",
-            "boat_image_2": "shopify://shop_images/IMG_4544.jpg",
-            "boat_image_3": "shopify://shop_images/IMG_4545.jpg",
-            "boat_image_4": "shopify://shop_images/IMG_4543.jpg",
-            "boat_image_5": "shopify://shop_images/IMG_4547.jpg",
-            "boat_name": "Kraken 15.5",
-            "boat_brand": "Jackson Kayak",
-            "boat_year": "2017",
+            "boat_image": "shopify://shop_images/IMG_5264.heic",
+            "boat_image_2": "shopify://shop_images/IMG_5265.heic",
+            "boat_image_3": "shopify://shop_images/IMG_5266.heic",
+            "boat_image_4": "shopify://shop_images/IMG_5267.heic",
+            "boat_image_5": "shopify://shop_images/IMG_5268.heic",
+            "boat_name": "2024 Jackson Kayak Coosa FD Pedal Fishing Kayak",
+            "boat_brand": "",
+            "boat_year": "",
             "boat_condition": "good",
-            "boat_description": "2017 Jackson Kayak Kraken 15.5\n\nFeatures:\n-Functional rudder with foot controlled steering\n-straight and smooth ride\n-Good sized hatch at your feet that is pre-wired for a fish finder\n-Big covered front hatch\n-Framed aluminum seat with thermarest lumbar support and a Jackson waterproof seat bag\n- Battery box/tackles storage directly behind seat\n- functional live well (the big blue box behind the seat and battery box)\n- also includes a fish bag\n\nThe kraken is no longer made and has a cult following.  There is no comparable made by another company anymore - no one does the 14+' sit on top fishing kayak.  The Kraken moves fast through the water with space and stability to fish. \n\nWe are selling this item on behalf of a private seller.  Please feel encouraged to come to the shop to have a look or submit your best offer.",
-            "boat_price": "$850 or Best Offer",
-            "contact_info": "",
-            "is_sold": false
-          }
-        },
-        "boat_w8rCim": {
-          "type": "boat",
-          "settings": {
-            "boat_image": "shopify://shop_images/JOW_OT-Promos_Spring24_300Off-CarouselAds-OTPDL_4.jpg",
-            "boat_image_2": "shopify://shop_images/IMG_4537.heic",
-            "boat_image_3": "shopify://shop_images/IMG_4538.heic",
-            "boat_image_4": "shopify://shop_images/IMG_4539.heic",
-            "boat_name": "Sportsman Salty PDL 120",
-            "boat_brand": "Old Town",
-            "boat_year": "2023",
-            "boat_condition": "excellent",
-            "boat_description": "Impulse buy that she did not use -\n\nSold by us in 2023 to a lady who recently suffered a loss.  She thought she would start a new hobby and it just didn't pan out. \n\nNever even hit the water.\n\nThe first pic has the lowest price we ever saw on a Salty and she added some extras:\n\n- tow flag\n- astral life jacket (also current and retailed at $150)\n- we added a small piece of track at the stern so she could add her visibility flag (also included) \n- Cannon Escape E paddle (also made in USA)\n\nThis seller never registered the boat with Old Town, so the new owner would be able to get full warranty replacements.  That is lifetime on hull, 5 years on pedal drive starting from the date of your purchase, not hers.  We will act like that purchase never took place, as warranties do not transfer ownership.. \n\nPlease feel encouraged to ask questions or come by the shop anytime to have a look.",
-            "boat_price": "$2200 or Best Offer",
-            "contact_info": "",
-            "is_sold": false
-          }
-        },
-        "boat_KHcQca": {
-          "type": "boat",
-          "settings": {
-            "boat_image": "shopify://shop_images/IMG_4527.heic",
-            "boat_image_2": "shopify://shop_images/IMG_4528.heic",
-            "boat_image_3": "shopify://shop_images/IMG_4529.heic",
-            "boat_image_4": "shopify://shop_images/IMG_4530.heic",
-            "boat_image_5": "shopify://shop_images/IMG_4531.heic",
-            "boat_name": "Big Fish 103",
-            "boat_brand": "3 Waters",
-            "boat_year": "2020",
-            "boat_condition": "as-is",
-            "boat_description": "2020 3 Waters Big Fish kayak model Big Fish 103\n\n10'3 long\n\nVERY stable\n\nframed aluminum seat\n\noperable pedal drive and rudder system\n\nSeller made some repair around the rudder pin, mostly to reinforce the area.  He upgraded his kayak and was actively using this one until he did.  \n\n2 recessed rod holders\n\nGood storage space bow and stern\n\n\nPlease feel encouraged to submit your best offer.",
-            "boat_price": "$800 or Best Offer",
-            "contact_info": "",
-            "is_sold": false
-          }
-        },
-        "boat_74xE7B": {
-          "type": "boat",
-          "settings": {
-            "boat_image": "shopify://shop_images/IMG_4532.heic",
-            "boat_image_2": "shopify://shop_images/IMG_4536.heic",
-            "boat_image_3": "shopify://shop_images/IMG_4534.heic",
-            "boat_image_4": "shopify://shop_images/IMG_4533.heic",
-            "boat_image_5": "shopify://shop_images/IMG_4535.heic",
-            "boat_name": "Tsunami 145",
-            "boat_brand": "Wilderness Systems",
-            "boat_year": "2013",
-            "boat_condition": "good",
-            "boat_description": "2013 Wilderness Systems Tsunami Kayak with Rudder\n\nGreat condition, particularly for its age\n\nall the handles, bungee, and hatches look good\n\ncomes with a seals brand cockpit cover\n\nwe did the rudder install, so that is solid\n\nRetail for a new 14'6 comparable boat is 1500\n\nPlease feel encourage to come to the shop any time to have a look and to submit your best offer!",
-            "boat_price": "$650 or Best Offer",
-            "contact_info": "",
-            "is_sold": false
-          }
-        },
-        "boat_wQrgVB": {
-          "type": "boat",
-          "settings": {
-            "boat_image": "shopify://shop_images/747527126_1268589155208350_341057661511661850_n.jpg",
-            "boat_image_2": "shopify://shop_images/747514027_1005946075657877_4513955218207082115_n.jpg",
-            "boat_image_3": "shopify://shop_images/749390478_1754047575954418_1398708123181535480_n.jpg",
-            "boat_image_4": "shopify://shop_images/749343502_4168251906806241_5300768278275490117_n.jpg",
-            "boat_name": "Wilderness Systems Tarpon 120 Sit On Top Kayak",
-            "boat_brand": "Wilderness Systems",
-            "boat_year": "2016",
-            "boat_condition": "good",
-            "boat_description": "2016 great condition Wilderness Systems Tarpon 120 kayak\n\nFeatures:\n\n12' kayak in aqua/black color\n\nPhase 3 seat with 3 points of adjustability (raise and lower hips, raise lower back rest, back rest forward and back).\n\nBow hatch with lock.\nMid deck hatch with lock.\nAdjustable foot pegs.\nMolded in compartment with rubber mesh either side of the seat.\nGood amount of track and storage space at the stern. \n\nThis kayak is available to view any time at the shop.  And please feel encouraged to make your best offer!",
-            "boat_price": "$599 Or Best Offer",
+            "boat_description": "Like New 2024 Jackson Kayak Coosa FD fishing kayak includes rudder steering and pedal drive.  We sold this boat originally and the owner took excellent care of it; he is moving to a much lighter option. \n\nThis kayak is intended for a large user or someone with decreased agility. It offers excellent stability. Typically, vessel weight and enhanced stability go hand-in-hand. \n\nLength: 12'7\nWidth: 35\"\nWeight overall: 130lbs\nCapacity: 450lbs \n\nCoosa FD blends the popular Coosa HD hull and deck design Flex Drive Mark IV pedal drive. This pedal drive system is specially designed to retract the propeller into the hull, making it perfect for beaching or navigating submerged obstacles. \n\nJackson Kayak comfort framed seat sits in the hi or low cradle that is track mounted.  Provides a lot of seat adjustability \n\nFiberglass rod steering with a rudder in line with the keel\n\nRod tip storage either side, lots or track, locking hatches fore and aft, 2 recessed rod holders.\n\nThis model is still current and listed on the Jackson site, if you want more info.  Or, please ask us questions and feel encouraged to submit your best offer!",
+            "boat_price": "2400 or Best Offer",
             "contact_info": "",
             "is_sold": false
           }
@@ -147,58 +77,6 @@
             "is_sold": false
           }
         },
-        "boat_6ECVQA": {
-          "type": "boat",
-          "settings": {
-            "boat_image": "shopify://shop_images/723960946_1532301141953219_1180945146249084225_n-2.jpg",
-            "boat_image_2": "shopify://shop_images/724770182_1325287519135561_4417072439487181629_n-2.jpg",
-            "boat_image_3": "shopify://shop_images/724672799_1807059764008303_9067427914931187461_n-2.jpg",
-            "boat_name": "Malone Microsport 2-Kayak Trailer model MPG460G with Saddle Up Pro Carriers",
-            "boat_brand": "Malone Trailers",
-            "boat_year": "2022",
-            "boat_condition": "excellent",
-            "boat_description": "2022 Malone Microsports 2-Kayak trailer in like new condition.  Retail price is 2195\n\nIncludes 2 Saddle Up Pro kayak carrier kits, already installed.  Those retail for 220 each.\n\nMalone trailers don't come assembled and they are a PAIN to do, so consider the assembly cost in the asking price.  And, this one was assembled by us, so you know it was done right.\n\nTake a look at the leaf springs pic; seller claims to have used the trailer twice.  \n\n\nLike all of our listings, this trailer is being sold by us on behalf of a private seller.  You are welcome to come check it out at the shop anytime and please feel encouraged to submit your best offer!",
-            "boat_price": "$2000",
-            "contact_info": "",
-            "is_sold": false
-          }
-        },
-        "boat_zEaaVG": {
-          "type": "boat",
-          "settings": {
-            "boat_image": "shopify://shop_images/IMG_3762.heic",
-            "boat_image_2": "shopify://shop_images/IMG_3765.heic",
-            "boat_image_3": "shopify://shop_images/IMG_3764.heic",
-            "boat_image_4": "shopify://shop_images/IMG_3763.heic",
-            "boat_image_5": "shopify://shop_images/IMG_3766.heic",
-            "boat_name": "BonaFide SKF117 w/ Sidekick Wheels",
-            "boat_brand": "BonaFide",
-            "boat_year": "2026",
-            "boat_condition": "excellent",
-            "boat_description": "Used only a month before seller decided to upgrade to the JK Knarr - he wanted bigger. \n\n2026 Bonafide SKF117 with the Native Sidekick attached\n\nThis was a brand new model for Bonafide last year; this one is in the best color they make and is a 2026\n\nLightweight, super stable, designed to function as a mini flats boat.\n\nMade in NC - even the seat.\n\nWe have listed this kayak on behalf of a private seller.  Please come see it at the shop anytime and, as always, feel encouraged to submit your best offer!",
-            "boat_price": "$1200",
-            "contact_info": "",
-            "is_sold": false
-          }
-        },
-        "boat_GzjwBY": {
-          "type": "boat",
-          "settings": {
-            "boat_image": "shopify://shop_images/IMG_7327.jpg",
-            "boat_image_2": "shopify://shop_images/IMG_7330.jpg",
-            "boat_image_3": "shopify://shop_images/IMG_7332_ff2df0a8-31f3-49c5-9386-e9e63df955b2.jpg",
-            "boat_image_4": "shopify://shop_images/IMG_7328.jpg",
-            "boat_image_5": "shopify://shop_images/IMG_7329.jpg",
-            "boat_name": "Bic Sports Stand Up Paddle Board Package",
-            "boat_brand": "Bic Sports",
-            "boat_year": "",
-            "boat_condition": "excellent",
-            "boat_description": "We have brand new Bic Sports Stand Up Paddle Board (SUP) available on consignment. This package is great for anyone looking for a super durable, yet very efficient paddling board. It is made of \"ace-tec\", Bic's thermoformed rigid plastic. Board will hold up to many years of use, even in our tough oyster filled waters. New leash, skeg, carbon shafted paddle, cover. Everything you need to get started in this fun and peaceful sport. On sale for $995 or best offer at Trusty Sail & Paddle in Morehead City, NC. Call or message with any questions! (252)499-9911. www.trustysailandpaddle.com",
-            "boat_price": "$995",
-            "contact_info": "",
-            "is_sold": false
-          }
-        },
         "boat_w7b3yG": {
           "type": "boat",
           "settings": {
@@ -235,16 +113,9 @@
         }
       },
       "block_order": [
-        "boat_zib9mi",
-        "boat_w8rCim",
-        "boat_KHcQca",
-        "boat_74xE7B",
-        "boat_wQrgVB",
+        "boat_6XMAUJ",
         "boat_68jVRi",
         "boat_qBzXh7",
-        "boat_6ECVQA",
-        "boat_zEaaVG",
-        "boat_GzjwBY",
         "boat_w7b3yG",
         "boat_bC8Urj"
       ],
